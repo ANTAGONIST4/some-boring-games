@@ -1,0 +1,46 @@
+/* ===================================
+   CONFIGURAÇÕES GERAIS
+=================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    min-height: 100vh;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+}
+
+/* ===================================
+   CABEÇALHO
+=================================== */
+
+#header {
+    width: 100%;
+}
+
+/* ===================================
+   CONTEÚDO PRINCIPAL
+=================================== */
+
+#main-content {
+    flex: 1;
+    width: 100%;
+}
+
+/* ===================================
+   RODAPÉ
+=================================== */
+
+#footer {
+    width: 100%;
+    text-align: center;
+}
