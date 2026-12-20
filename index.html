@@ -18,6 +18,153 @@
 
     <main id="main-content">
 
+        <!-- ÁREA DE AUTENTICAÇÃO -->
+        <section id="auth-section">
+
+            <!-- LOGIN -->
+            <div id="login-container">
+
+                <h2>Entrar</h2>
+
+                <form id="login-form">
+
+                    <input
+                        type="email"
+                        id="login-email"
+                        placeholder="E-mail"
+                        required
+                    >
+
+                    <input
+                        type="password"
+                        id="login-password"
+                        placeholder="Senha"
+                        required
+                    >
+
+                    <button type="submit">Entrar</button>
+
+                </form>
+
+                <button id="show-register">Criar conta</button>
+
+                <button id="show-recovery">Esqueci minha senha</button>
+
+            </div>
+
+            <!-- CADASTRO -->
+            <div id="register-container" hidden>
+
+                <h2>Criar conta</h2>
+
+                <form id="register-form">
+
+                    <input
+                        type="text"
+                        id="register-username"
+                        placeholder="Nome de usuário"
+                        minlength="3"
+                        maxlength="20"
+                        required
+                    >
+
+                    <input
+                        type="email"
+                        id="register-email"
+                        placeholder="E-mail"
+                        required
+                    >
+
+                    <input
+                        type="password"
+                        id="register-password"
+                        placeholder="Senha"
+                        minlength="8"
+                        required
+                    >
+
+                    <input
+                        type="password"
+                        id="register-confirm-password"
+                        placeholder="Confirmar senha"
+                        minlength="8"
+                        required
+                    >
+
+                    <button type="submit">Cadastrar</button>
+
+                </form>
+
+                <button id="show-login">Já tenho uma conta</button>
+
+            </div>
+
+            <!-- RECUPERAÇÃO DE SENHA -->
+            <div id="recovery-container" hidden>
+
+                <h2>Recuperar senha</h2>
+
+                <form id="recovery-form">
+
+                    <input
+                        type="email"
+                        id="recovery-email"
+                        placeholder="Seu e-mail cadastrado"
+                        required
+                    >
+
+                    <button type="submit">Enviar link de recuperação</button>
+
+                </form>
+
+                <button id="recovery-back">Voltar</button>
+
+            </div>
+
+            <!-- NOVA SENHA -->
+            <div id="new-password-container" hidden>
+
+                <h2>Nova senha</h2>
+
+                <form id="new-password-form">
+
+                    <input
+                        type="password"
+                        id="new-password"
+                        placeholder="Nova senha"
+                        minlength="8"
+                        required
+                    >
+
+                    <input
+                        type="password"
+                        id="confirm-new-password"
+                        placeholder="Confirmar nova senha"
+                        minlength="8"
+                        required
+                    >
+
+                    <button type="submit">Salvar nova senha</button>
+
+                </form>
+
+            </div>
+
+            <p id="auth-message" role="status" aria-live="polite"></p>
+
+        </section>
+
+        <!-- ÁREA DO USUÁRIO LOGADO -->
+        <section id="user-section" hidden>
+
+            <h2>Bem-vindo!</h2>
+
+            <p id="user-display-name"></p>
+
+            <button id="logout-button">Sair da conta</button>
+
+        </section>
+
     </main>
 
     <footer id="footer">

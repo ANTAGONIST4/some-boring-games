@@ -8,6 +8,10 @@
     box-sizing: border-box;
 }
 
+[hidden] {
+    display: none !important;
+}
+
 html {
     scroll-behavior: smooth;
 }
@@ -15,6 +19,8 @@ html {
 body {
     min-height: 100vh;
     font-family: Arial, sans-serif;
+    background: #111827;
+    color: #ffffff;
     display: flex;
     flex-direction: column;
 }
@@ -25,6 +31,13 @@ body {
 
 #header {
     width: 100%;
+    padding: 25px;
+    text-align: center;
+    background: #1f2937;
+}
+
+#header h1 {
+    font-size: 28px;
 }
 
 /* ===================================
@@ -34,6 +47,109 @@ body {
 #main-content {
     flex: 1;
     width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 15px;
+}
+
+/* ===================================
+   AUTENTICAÇÃO
+=================================== */
+
+#auth-section,
+#user-section {
+    width: 100%;
+    max-width: 400px;
+    padding: 30px;
+    background: #1f2937;
+    border-radius: 14px;
+    text-align: center;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+}
+
+#auth-section h2,
+#user-section h2 {
+    margin-bottom: 25px;
+    font-size: 25px;
+}
+
+/* ===================================
+   FORMULÁRIOS
+=================================== */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+input {
+    width: 100%;
+    padding: 14px;
+    border: 1px solid #374151;
+    border-radius: 8px;
+    background: #111827;
+    color: #ffffff;
+    font-size: 15px;
+    outline: none;
+}
+
+input:focus {
+    border-color: #6366f1;
+}
+
+input::placeholder {
+    color: #9ca3af;
+}
+
+/* ===================================
+   BOTÕES
+=================================== */
+
+button {
+    width: 100%;
+    padding: 13px;
+    border: none;
+    border-radius: 8px;
+    background: #6366f1;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.2s;
+}
+
+button:hover {
+    background: #4f46e5;
+}
+
+#auth-section > div > button {
+    margin-top: 12px;
+    background: #374151;
+}
+
+#auth-section > div > button:hover {
+    background: #4b5563;
+}
+
+/* ===================================
+   MENSAGENS
+=================================== */
+
+#auth-message {
+    margin-top: 18px;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+/* ===================================
+   ÁREA DO USUÁRIO
+=================================== */
+
+#user-display-name {
+    margin-bottom: 20px;
+    color: #d1d5db;
 }
 
 /* ===================================
@@ -42,5 +158,26 @@ body {
 
 #footer {
     width: 100%;
+    padding: 20px;
     text-align: center;
+    background: #1f2937;
+    color: #9ca3af;
+    font-size: 13px;
+}
+
+/* ===================================
+   RESPONSIVIDADE
+=================================== */
+
+@media (max-width: 480px) {
+
+    #header h1 {
+        font-size: 23px;
+    }
+
+    #auth-section,
+    #user-section {
+        padding: 23px;
+    }
+
 }
